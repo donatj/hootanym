@@ -17,7 +17,7 @@
   "author": "Jesse G Donat <donatj@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "@types/chrome": "^0.3.2"
+    "@types/chrome": "^0.3.9"
   },
   "devDependencies": {
     "@rollup/plugin-typescript": "^12.3.1",
