@@ -23,7 +23,7 @@
     "@rollup/plugin-typescript": "^12.3.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.94.0",
-    "rollup": "^4.66.0",
+    "rollup": "^4.69.0",
     "sass": "^1.108.2",
     "tslib": "^2.8.1",
     "typescript": "^6.0.3"
