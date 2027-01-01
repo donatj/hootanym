@@ -215,12 +215,10 @@ export function lookupKeybaseCached(
 		try {
 			localStorage.setItem(cacheKey, JSON.stringify(cache));
 		} catch (error) {
-			if (
-				!(
-					error instanceof DOMException &&
-					error.name === "QuotaExceededError"
-				)
-			) {
+			if (!(
+				error instanceof DOMException &&
+				error.name === "QuotaExceededError"
+			)) {
 				throw error;
 			}
 			Object.keys(localStorage)
