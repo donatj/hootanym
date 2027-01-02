@@ -20,7 +20,7 @@
     "@types/chrome": "^0.3.10"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "^12.3.1",
+    "@rollup/plugin-typescript": "^12.4.0",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
     "rollup": "^5.2.1",
